@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="225" viewBox="0 0 495 225" role="img" aria-label="All-time: 256 commits, 325 contributions, current streak 1 days, longest 7 days">
+<title>All-time: 256 commits, 325 contributions, current streak 1 days, longest 7 days</title>
+<style>
+  .bg { fill: #ffffff; stroke: #d0d7de; }
+  .t { fill: #1f2328; font: 600 15px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .v { fill: #1f2328; font: 600 21px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .l { fill: #59636e; font: 400 11.5px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .s { fill: #59636e; font: 400 12px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .n { fill: #0969da; font: 600 14px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .add { fill: #1a7f37; } .del { fill: #cf222e; } .track { fill: #eff2f5; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #0d1117; stroke: #30363d; }
+    .t, .v { fill: #e6edf3; } .l, .s { fill: #9198a1; } .n { fill: #4493f8; }
+    .add { fill: #3fb950; } .del { fill: #f85149; } .track { fill: #21262d; }
+  }
+</style>
+<rect class="bg" x="0.5" y="0.5" rx="8" width="494" height="224"/>
+<text x="25" y="35" class="t">All-time</text>
+<text x="470" y="35" class="s" text-anchor="end">since Feb 7, 2023</text>
+<text x="25" y="72" class="v">256</text>
+<text x="25" y="90" class="l">commits</text>
+<text x="136" y="72" class="v">325</text>
+<text x="136" y="90" class="l">contributions</text>
+<text x="248" y="72" class="v">1d</text>
+<text x="248" y="90" class="l">current streak</text>
+<text x="359" y="72" class="v">7d</text>
+<text x="359" y="90" class="l">longest streak</text>
+<text x="25" y="122" class="s">29 public repos · 0 stars · 38 pull requests · 0 issues</text>
+<text x="25" y="141" class="s">Longest streak: Sep 22 – Sep 28, 2025</text>
+<rect class="track" x="25" y="158" width="445" height="8" rx="4"/>
+<clipPath id="bar158"><rect x="25" y="158" width="445" height="8" rx="4"/></clipPath>
+<g clip-path="url(#bar158)">
+<rect x="25.0" y="158" width="247.7" height="8" fill="#3178c6"/>
+<rect x="272.7" y="158" width="55.0" height="8" fill="#A97BFF"/>
+<rect x="327.8" y="158" width="31.2" height="8" fill="#3572A5"/>
+<rect x="359.0" y="158" width="30.9" height="8" fill="#F05138"/>
+<rect x="389.9" y="158" width="29.2" height="8" fill="#e34c26"/>
+<rect x="419.1" y="158" width="23.5" height="8" fill="#663399"/>
+<rect x="442.6" y="158" width="27.4" height="8" fill="#8b949e"/>
+</g>
+<circle cx="30.0" cy="181" r="5" fill="#3178c6"/>
+<text x="40.0" y="185" class="s">TypeScript 55.7%</text>
+<circle cx="167.5" cy="181" r="5" fill="#A97BFF"/>
+<text x="177.5" y="185" class="s">Kotlin 12.4%</text>
+<circle cx="278.2" cy="181" r="5" fill="#3572A5"/>
+<text x="288.2" y="185" class="s">Python 7.0%</text>
+<circle cx="382.1" cy="181" r="5" fill="#F05138"/>
+<text x="392.1" y="185" class="s">Swift 6.9%</text>
+<circle cx="30.0" cy="201" r="5" fill="#e34c26"/>
+<text x="40.0" y="205" class="s">HTML 6.6%</text>
+<circle cx="120.5" cy="201" r="5" fill="#663399"/>
+<text x="130.5" y="205" class="s">CSS 5.3%</text>
+<circle cx="204.2" cy="201" r="5" fill="#8b949e"/>
+<text x="214.2" y="205" class="s">Other 6.2%</text>
+</svg>
