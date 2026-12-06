@@ -23,7 +23,6 @@ and I'm always working on something new.
 
 **Beyond work**
 
-- 📱 My hobby is building Android and Mac apps
 - 💡 I want to work on real projects that create real value
 - 🌱 Ambitious, a bit of an overthinker, and a wonderer who's happy to explore new things
 
