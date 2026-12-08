@@ -45,8 +45,8 @@ and I'm always working on something new.
 <!-- RECENT:START -->
 | Repository | About | Language | Last push |
 | --- | --- | --- | --- |
-| [memy](https://github.com/vrlegacy/memy) | memy — turn any situation into a meme (Sarvam AI + KLIPY) | JavaScript | Dec 7, 2026 |
-| [uptime-sentinel](https://github.com/vrlegacy/uptime-sentinel) | Status monitor + auto-repair for my apps, running on GitHub Actions and Pages | JavaScript | Dec 7, 2026 |
+| [memy](https://github.com/vrlegacy/memy) | memy — turn any situation into a meme (Sarvam AI + KLIPY) | JavaScript | Dec 8, 2026 |
+| [uptime-sentinel](https://github.com/vrlegacy/uptime-sentinel) | Status monitor + auto-repair for my apps, running on GitHub Actions and Pages | JavaScript | Dec 8, 2026 |
 | [PrintPrep](https://github.com/vrlegacy/PrintPrep) | — | Kotlin | Dec 6, 2026 |
 | [house-3d-model](https://github.com/vrlegacy/house-3d-model) | Interactive 3D model of a house and two renovation options (three.js) | HTML | Dec 5, 2026 |
 | [fin_ocr_frontend](https://github.com/vrlegacy/fin_ocr_frontend) | — | TypeScript | Nov 28, 2026 |
@@ -74,15 +74,15 @@ and I'm always working on something new.
 <sub>All numbers on this page count public repository activity only.</sub>
 
 <!-- MONTH:START -->
-<img src="assets/stats-month.svg" alt="Last 30 days: 26 commits, 13,609 lines added, 2,422 removed">
+<img src="assets/stats-month.svg" alt="Last 30 days: 28 commits, 13,670 lines added, 2,460 removed">
 <!-- MONTH:END -->
 
 ## 🏆 All-time
 
 <!-- ALLTIME:START -->
-<img src="assets/stats-alltime.svg" alt="All-time: 272 commits, 343 contributions, longest streak 7 days">
+<img src="assets/stats-alltime.svg" alt="All-time: 274 commits, 345 contributions, longest streak 7 days">
 <!-- ALLTIME:END -->
 
 <!-- UPDATED:START -->
-<sub>Stats regenerated daily by a GitHub Action · last run Dec 7, 2026 11:49 UTC</sub>
+<sub>Stats regenerated daily by a GitHub Action · last run Dec 8, 2026 13:28 UTC</sub>
 <!-- UPDATED:END -->
