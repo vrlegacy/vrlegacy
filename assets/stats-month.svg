@@ -16,7 +16,7 @@
 </style>
 <rect class="bg" x="0.5" y="0.5" rx="8" width="494" height="240"/>
 <text x="25" y="35" class="t">Last 30 days</text>
-<text x="470" y="35" class="s" text-anchor="end">Nov 9 – Dec 9, 2026</text>
+<text x="470" y="35" class="s" text-anchor="end">Nov 10 – Dec 10, 2026</text>
 <text x="25" y="72" class="v">27</text>
 <text x="25" y="90" class="l">commits</text>
 <text x="136" y="72" class="v add">+12,691</text>
@@ -48,5 +48,5 @@
 <text x="40.0" y="187" class="s">C 3.9%</text>
 <circle cx="100.3" cy="183" r="5" fill="#8b949e"/>
 <text x="110.3" y="187" class="s">Other 1.1%</text>
-<text x="25" y="213" class="s">Frameworks: Jetpack Compose · Android · Three.js · Express</text>
+<text x="25" y="213" class="s">Frameworks: Android · Jetpack Compose · Three.js · Express</text>
 </svg>
