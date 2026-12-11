@@ -16,7 +16,7 @@
 </style>
 <rect class="bg" x="0.5" y="0.5" rx="8" width="494" height="240"/>
 <text x="25" y="35" class="t">Last 30 days</text>
-<text x="470" y="35" class="s" text-anchor="end">Nov 10 – Dec 10, 2026</text>
+<text x="470" y="35" class="s" text-anchor="end">Nov 11 – Dec 11, 2026</text>
 <text x="25" y="72" class="v">27</text>
 <text x="25" y="90" class="l">commits</text>
 <text x="136" y="72" class="v add">+12,691</text>
