@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="241" viewBox="0 0 495 241" role="img" aria-label="Last 30 days: 45 commits, +17,358 / -2,262 lines">
-<title>Last 30 days: 45 commits, +17,358 / -2,262 lines</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="241" viewBox="0 0 495 241" role="img" aria-label="Last 30 days: 45 commits, +16,320 / -2,005 lines">
+<title>Last 30 days: 45 commits, +16,320 / -2,005 lines</title>
 <style>
   .bg { fill: #ffffff; stroke: #d0d7de; }
   .t { fill: #1f2328; font: 600 15px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
@@ -16,12 +16,12 @@
 </style>
 <rect class="bg" x="0.5" y="0.5" rx="8" width="494" height="240"/>
 <text x="25" y="35" class="t">Last 30 days</text>
-<text x="470" y="35" class="s" text-anchor="end">Nov 23 – Dec 23, 2026</text>
+<text x="470" y="35" class="s" text-anchor="end">Nov 24 – Dec 24, 2026</text>
 <text x="25" y="72" class="v">45</text>
 <text x="25" y="90" class="l">commits</text>
-<text x="136" y="72" class="v add">+17,358</text>
+<text x="136" y="72" class="v add">+16,320</text>
 <text x="136" y="90" class="l">lines added</text>
-<text x="248" y="72" class="v del">−2,262</text>
+<text x="248" y="72" class="v del">−2,005</text>
 <text x="248" y="90" class="l">lines removed</text>
 <text x="359" y="72" class="v">10/30</text>
 <text x="359" y="90" class="l">active days</text>
@@ -29,24 +29,24 @@
 <rect class="track" x="25" y="140" width="445" height="8" rx="4"/>
 <clipPath id="bar140"><rect x="25" y="140" width="445" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar140)">
-<rect x="25.0" y="140" width="144.5" height="8" fill="#A97BFF"/>
-<rect x="169.5" y="140" width="139.8" height="8" fill="#e34c26"/>
-<rect x="309.3" y="140" width="107.8" height="8" fill="#7355dd"/>
-<rect x="417.1" y="140" width="25.7" height="8" fill="#3572A5"/>
-<rect x="442.9" y="140" width="13.4" height="8" fill="#f1e05a"/>
-<rect x="456.3" y="140" width="13.7" height="8" fill="#8b949e"/>
+<rect x="25.0" y="140" width="149.7" height="8" fill="#e34c26"/>
+<rect x="174.7" y="140" width="137.6" height="8" fill="#A97BFF"/>
+<rect x="312.3" y="140" width="102.7" height="8" fill="#7355dd"/>
+<rect x="415.0" y="140" width="27.6" height="8" fill="#3572A5"/>
+<rect x="442.6" y="140" width="14.3" height="8" fill="#f1e05a"/>
+<rect x="456.9" y="140" width="13.1" height="8" fill="#8b949e"/>
 </g>
-<circle cx="30.0" cy="163" r="5" fill="#A97BFF"/>
-<text x="40.0" y="167" class="s">Kotlin 32.5%</text>
-<circle cx="140.6" cy="163" r="5" fill="#e34c26"/>
-<text x="150.6" y="167" class="s">HTML 31.4%</text>
+<circle cx="30.0" cy="163" r="5" fill="#e34c26"/>
+<text x="40.0" y="167" class="s">HTML 33.6%</text>
+<circle cx="127.2" cy="163" r="5" fill="#A97BFF"/>
+<text x="137.2" y="167" class="s">Kotlin 30.9%</text>
 <circle cx="237.8" cy="163" r="5" fill="#7355dd"/>
-<text x="247.8" y="167" class="s">C# 24.2%</text>
+<text x="247.8" y="167" class="s">C# 23.1%</text>
 <circle cx="321.6" cy="163" r="5" fill="#3572A5"/>
-<text x="331.6" y="167" class="s">Python 5.8%</text>
+<text x="331.6" y="167" class="s">Python 6.2%</text>
 <circle cx="30.0" cy="183" r="5" fill="#f1e05a"/>
-<text x="40.0" y="187" class="s">JavaScript 3.0%</text>
+<text x="40.0" y="187" class="s">JavaScript 3.2%</text>
 <circle cx="160.8" cy="183" r="5" fill="#8b949e"/>
-<text x="170.8" y="187" class="s">Other 3.1%</text>
+<text x="170.8" y="187" class="s">Other 2.9%</text>
 <text x="25" y="213" class="s">Frameworks: Jetpack Compose · Android · Three.js · Express</text>
 </svg>
