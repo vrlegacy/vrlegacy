@@ -45,7 +45,7 @@ and I'm always working on something new.
 <!-- RECENT:START -->
 | Repository | About | Language | Last push |
 | --- | --- | --- | --- |
-| [uptime-sentinel](https://github.com/vrlegacy/uptime-sentinel) | Status monitor + auto-repair for my apps, running on GitHub Actions and Pages | JavaScript | Dec 24, 2026 |
+| [uptime-sentinel](https://github.com/vrlegacy/uptime-sentinel) | Status monitor + auto-repair for my apps, running on GitHub Actions and Pages | JavaScript | Dec 25, 2026 |
 | [myjob-tracker](https://github.com/vrlegacy/myjob-tracker) | Job tracker table (GitHub Pages + Supabase) | HTML | Dec 21, 2026 |
 | [iphone17-case-builder](https://github.com/vrlegacy/iphone17-case-builder) | Build your own iPhone 17 case in 3D in the browser: shape options, name on the side, STL export | HTML | Dec 20, 2026 |
 | [PrintPrep](https://github.com/vrlegacy/PrintPrep) | — | Kotlin | Dec 19, 2026 |
@@ -74,7 +74,7 @@ and I'm always working on something new.
 <sub>All numbers on this page count public repository activity only.</sub>
 
 <!-- MONTH:START -->
-<img src="assets/stats-month.svg" alt="Last 30 days: 45 commits, 16,320 lines added, 2,005 removed">
+<img src="assets/stats-month.svg" alt="Last 30 days: 38 commits, 15,823 lines added, 1,867 removed">
 <!-- MONTH:END -->
 
 ## 🏆 All-time
@@ -84,5 +84,5 @@ and I'm always working on something new.
 <!-- ALLTIME:END -->
 
 <!-- UPDATED:START -->
-<sub>Stats regenerated daily by a GitHub Action · last run Dec 24, 2026 09:02 UTC</sub>
+<sub>Stats regenerated daily by a GitHub Action · last run Dec 25, 2026 09:14 UTC</sub>
 <!-- UPDATED:END -->
