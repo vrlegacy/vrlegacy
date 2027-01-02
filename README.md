@@ -45,7 +45,7 @@ and I'm always working on something new.
 <!-- RECENT:START -->
 | Repository | About | Language | Last push |
 | --- | --- | --- | --- |
-| [uptime-sentinel](https://github.com/vrlegacy/uptime-sentinel) | Status monitor + auto-repair for my apps, running on GitHub Actions and Pages | JavaScript | Jan 1, 2027 |
+| [uptime-sentinel](https://github.com/vrlegacy/uptime-sentinel) | Status monitor + auto-repair for my apps, running on GitHub Actions and Pages | JavaScript | Jan 2, 2027 |
 | [myjob-tracker](https://github.com/vrlegacy/myjob-tracker) | Job tracker table (GitHub Pages + Supabase) | HTML | Dec 21, 2026 |
 | [iphone17-case-builder](https://github.com/vrlegacy/iphone17-case-builder) | Build your own iPhone 17 case in 3D in the browser: shape options, name on the side, STL export | HTML | Dec 20, 2026 |
 | [PrintPrep](https://github.com/vrlegacy/PrintPrep) | — | Kotlin | Dec 19, 2026 |
@@ -84,5 +84,5 @@ and I'm always working on something new.
 <!-- ALLTIME:END -->
 
 <!-- UPDATED:START -->
-<sub>Stats regenerated daily by a GitHub Action · last run Jan 1, 2027 09:57 UTC</sub>
+<sub>Stats regenerated daily by a GitHub Action · last run Jan 2, 2027 09:24 UTC</sub>
 <!-- UPDATED:END -->
